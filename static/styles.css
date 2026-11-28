@@ -1411,7 +1411,8 @@ section h6 {
     }
 
     .site-header {
-        position: static;
+        /* relative (not static) so the absolutely positioned .rule stays anchored to the header */
+        position: relative;
         padding: var(--spacing-4) 0 var(--spacing-3);
     }
 
