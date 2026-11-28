@@ -29,6 +29,38 @@
         "ratio":        { "score": 4.2,   "notes": "Enough space for soap and not much else. Good for discouraging clutter." },
         "total":        { "score": 3.65, "notes": "Big points for the foot pedal." }
     }
+},
+
+{
+    "name": "Collington",
+    "location": "Baltimore, MD",
+    "date": "2026-11-28",
+    "photo": "baltimore.png",
+    "summary": "We do beg your pardon, but we are in your garden.",
+    "reviewer": "Nat & Annabella",
+    "ratings": {
+        "aesthetics":   { "score": 4.5,   "notes": "Matte black tap is nice. Nicely accessorised; towel stand is nifty." },
+        "splash":       { "score": 4.0, "notes": "Could be deeper, but decent. Haven't tried to wash face in it (yet)." },
+        "practicality": { "score": 4.5,   "notes": "Serves its purpose as a hand-washing sink in a downstairs bathroom. No foot pedal." },
+        "ratio":        { "score": 4.3,   "notes": "Excellent for a downstairs bathroom. Good counter, but there could be more floor space and less counter." },
+        "total":        { "score": 4.33, "notes": "We do like the tap. The combination of materials, textures, and colors make this sink stand out among the crowd." }
+    }
+},
+
+{
+    "name": "New Vassar",
+    "location": "Cambridge, MA",
+    "date": "2026-11-28",
+    "photo": "Nat.png",
+    "summary": "If my grandmother had wheels, she would have been a bike",
+    "reviewer": "Nat & Annabella",
+    "ratings": {
+        "aesthetics":   { "score": 3.2,   "notes": "3 point for the 'unique' style. 0.2 for the decor (Susan and Rosanne)." },
+        "splash":       { "score": 3.9, "notes": "Here's the thing: Nat never splashes, but his guests seem incapable of using this sink without splashing." },
+        "practicality": { "score": 3.5,   "notes": "It's very well lit, the counterspace is useful, and it has a plug. But the tap is AWFUL (not enough flow). Points for storage." },
+        "ratio":        { "score": 3.2,   "notes": "Good for people with lots of stuff. Also plenty of space to decorate with high-quality Goodwill purchases. Would be better if the sink was bigger." },
+        "total":        { "score": 3.45, "notes": "Not enough flow. Flow: cruicial for a sink." }
+    }
 }
 
 ]
