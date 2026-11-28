@@ -61,7 +61,7 @@
     <div class="wrapper">
         <div class="page-header">
             <h1>Rate. That. Sink.</h1>
-            <p>A highly scientific review of sinks.</p>
+            <p>A quest to find the ideal sink.</p>
         </div>
 
         {#if sinks.length === 0}
