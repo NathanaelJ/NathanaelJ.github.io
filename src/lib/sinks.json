@@ -61,6 +61,22 @@
         "ratio":        { "score": 3.2,   "notes": "Good for people with lots of stuff. Also plenty of space to decorate with high-quality Goodwill purchases. Would be better if the sink was bigger." },
         "total":        { "score": 3.45, "notes": "Not enough flow. Flow: cruicial for a sink." }
     }
+},
+
+{
+    "name": "Collington Kitchen",
+    "location": "Baltimore, MD",
+    "date": "2026-11-28",
+    "photo": "Collington.png",
+    "summary": "",
+    "reviewer": "Nat & Annabella",
+    "ratings": {
+        "aesthetics":   { "score": 4.0,   "notes": "Simple but pleasing. Good combo of tiles/ colors. Sink could be ceramic." },
+        "splash":       { "score": 4.9, "notes": "Basically no splash." },
+        "practicality": { "score": 4.3,   "notes": "Garbage disposal, retractable hose (but the hose power could be improved). But no built-in draining board. Double-sink would be extra nice." },
+        "ratio":        { "score": 3.7,   "notes": "Everything could be bigger. But lack of counterspace discourages dirty dishes." },
+        "total":        { "score": 4.23, "notes": "As far as kitchen sinks go, not the best we've ever seen, but still pretty neat." }
+    }
 }
 
 ]
